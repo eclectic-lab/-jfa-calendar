@@ -20,227 +20,8 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:jfa-match-20260329-02d65eb7baf78a67@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260329T020000
-DTEND;TZID=Asia/Tokyo:20260329T040000
-SUMMARY:代表[A]スコットランド【KIRIN WORLD CHALLENGE 2026】
-DESCRIPTION:大会名: KIRIN WORLD CHALLENGE 2026\n対戦カード: 日本
- 代表 vs スコットランド\nキックオフ: 02:00 (JST)\n会場: グ
- ラスゴー(スコットランド)／ハムデン・パーク\n試合結
- 果: ○1-0\n詳細ページ: https://www.jfa.jp/samuraiblue/20260328/\n\n
- ※JFA公式サイトより自動取得した日程情報です。
-LOCATION:グラスゴー(スコットランド)／ハムデン・パーク
-URL:https://www.jfa.jp/samuraiblue/20260328/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20260401-1a879942670b3c93@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260401T034500
-DTEND;TZID=Asia/Tokyo:20260401T054500
-SUMMARY:代表[A]イングランド【KIRIN WORLD CHALLENGE 2026】
-DESCRIPTION:大会名: KIRIN WORLD CHALLENGE 2026\n対戦カード: 日本
- 代表 vs イングランド\nキックオフ: 03:45 (JST)\n会場: ロン
- ドン(イングランド)／ウェンブリー・スタジアム\n試合
- 結果: ○1-0\n詳細ページ: https://www.jfa.jp/samuraiblue/20260331/\
- n\n※JFA公式サイトより自動取得した日程情報です。
-LOCATION:ロンドン(イングランド)／ウェンブリー・スタジ
- アム
-URL:https://www.jfa.jp/samuraiblue/20260331/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20260531-9f379ee26b4a138a@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260531T192500
-DTEND;TZID=Asia/Tokyo:20260531T212500
-SUMMARY:代表[H]アイスランド【キリンチャレンジカップ2026
-  ひとつになるから強くなる。】
-DESCRIPTION:大会名: キリンチャレンジカップ2026 ひとつに
- なるから強くなる。\n対戦カード: 日本代表 vs アイスラ
- ンド\nキックオフ: 19:25 (JST)\n会場: 東京／国立競技場\n
- 試合結果: 〇1-0\n詳細ページ: https://www.jfa.jp/samuraiblue/2026
- 0531/\n\n※JFA公式サイトより自動取得した日程情報です
- 。
-LOCATION:東京／国立競技場
-URL:https://www.jfa.jp/samuraiblue/20260531/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20260615-b7f75ee3f9159a99@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260615T050000
-DTEND;TZID=Asia/Tokyo:20260615T070000
-SUMMARY:代表[A]オランダ【FIFAワールドカップ2026】
-DESCRIPTION:大会名: FIFAワールドカップ2026\n対戦カード: 日
- 本代表 vs オランダ\nキックオフ: 05:00 (JST)\n会場: ダラス
- (アメリカ)／Dallas Stadium\n試合結果: △2-2\n詳細ページ: ht
- tps://www.jfa.jp/samuraiblue/worldcup_2026/\n\n※JFA公式サイトより
- 自動取得した日程情報です。
-LOCATION:ダラス(アメリカ)／Dallas Stadium
-URL:https://www.jfa.jp/samuraiblue/worldcup_2026/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20260621-a3285a50795463d8@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260621T130000
-DTEND;TZID=Asia/Tokyo:20260621T150000
-SUMMARY:代表[A]チュニジア【FIFAワールドカップ2026】
-DESCRIPTION:大会名: FIFAワールドカップ2026\n対戦カード: 日
- 本代表 vs チュニジア\nキックオフ: 13:00 (JST)\n会場: モン
- テレイ(メキシコ)／Estadio Monterrey\n試合結果: 〇4-0\n詳細
- ページ: https://www.jfa.jp/samuraiblue/worldcup_2026/\n\n※JFA公式
- サイトより自動取得した日程情報です。
-LOCATION:モンテレイ(メキシコ)／Estadio Monterrey
-URL:https://www.jfa.jp/samuraiblue/worldcup_2026/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20260626-381ce43ae12c88d5@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260626T080000
-DTEND;TZID=Asia/Tokyo:20260626T100000
-SUMMARY:代表[A]スウェーデン【FIFAワールドカップ2026】
-DESCRIPTION:大会名: FIFAワールドカップ2026\n対戦カード: 日
- 本代表 vs スウェーデン\nキックオフ: 08:00 (JST)\n会場: ダ
- ラス(アメリカ)／Dallas Stadium\n試合結果: △1-1\n詳細ペー
- ジ: https://www.jfa.jp/samuraiblue/worldcup_2026/\n\n※JFA公式サイ
- トより自動取得した日程情報です。
-LOCATION:ダラス(アメリカ)／Dallas Stadium
-URL:https://www.jfa.jp/samuraiblue/worldcup_2026/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20260630-1409535329fe4fcc@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260630T020000
-DTEND;TZID=Asia/Tokyo:20260630T040000
-SUMMARY:代表[A]ブラジル【FIFAワールドカップ2026】
-DESCRIPTION:大会名: FIFAワールドカップ2026\n対戦カード: 日
- 本代表 vs ブラジル\nキックオフ: 02:00 (JST)\n会場: ヒュー
- ストン(アメリカ)／ヒューストンスタジアム\n試合結果:
-  ●1-2\n詳細ページ: https://www.jfa.jp/samuraiblue/worldcup_2026/\n\
- n※JFA公式サイトより自動取得した日程情報です。
-LOCATION:ヒューストン(アメリカ)／ヒューストンスタジア
- ム
-URL:https://www.jfa.jp/samuraiblue/worldcup_2026/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20260924-e7bee8fc03140060@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260924T190500
-DTEND;TZID=Asia/Tokyo:20260924T210500
-SUMMARY:代表[H]ウルグアイ【キリンチャレンジカップ2026】
-DESCRIPTION:大会名: キリンチャレンジカップ2026\n対戦カー
- ド: 日本代表 vs ウルグアイ\nキックオフ: 19:05 (JST)\n会場
- : 宮城／キューアンドエースタジアムみやぎ\n試合結果:
-  〇3-1\n詳細ページ: https://www.jfa.jp/samuraiblue/20260924/\n\n※J
- FA公式サイトより自動取得した日程情報です。
-LOCATION:宮城／キューアンドエースタジアムみやぎ
-URL:https://www.jfa.jp/samuraiblue/20260924/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20260928-0e20795dab6248d4@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20260928T192500
-DTEND;TZID=Asia/Tokyo:20260928T212500
-SUMMARY:代表[H]ベネズエラ【キリンチャレンジカップ2026】
-DESCRIPTION:大会名: キリンチャレンジカップ2026\n対戦カー
- ド: 日本代表 vs ベネズエラ\nキックオフ: 19:25 (JST)\n会場
- : 広島／エディオンピースウイング広島\n試合結果: 〇2-
- 1\n詳細ページ: https://www.jfa.jp/samuraiblue/20260928/\n\n※JFA公
- 式サイトより自動取得した日程情報です。
-LOCATION:広島／エディオンピースウイング広島
-URL:https://www.jfa.jp/samuraiblue/20260928/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20261001-2e808022ea48511e@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20261001T191000
-DTEND;TZID=Asia/Tokyo:20261001T211000
-SUMMARY:代表[H]エクアドル【キリンカップサッカー2026】
-DESCRIPTION:大会名: キリンカップサッカー2026\n対戦カード:
-  日本代表 vs エクアドル\nキックオフ: 19:10 (JST)\n会場: 
- 神奈川／横浜国際総合競技場\n試合結果: 〇0-0PK5-4\n詳細
- ページ: https://www.jfa.jp/samuraiblue/kirincupsoccer_2026/\n\n※JFA
- 公式サイトより自動取得した日程情報です。
-LOCATION:神奈川／横浜国際総合競技場
-URL:https://www.jfa.jp/samuraiblue/kirincupsoccer_2026/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20261005-0b56f6937fab60e0@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20261005T193000
-DTEND;TZID=Asia/Tokyo:20261005T213000
-SUMMARY:代表[H]ニュージーランド【キリンカップサッカー2
- 026】
-DESCRIPTION:大会名: キリンカップサッカー2026\n対戦カード:
-  日本代表 vs ニュージーランド\nキックオフ: 19:30 (JST)\n
- 会場: 東京／国立競技場\n試合結果: 〇2-1\n詳細ページ: h
- ttps://www.jfa.jp/samuraiblue/kirincupsoccer_2026/\n\n※JFA公式サイ
- トより自動取得した日程情報です。
-LOCATION:東京／国立競技場
-URL:https://www.jfa.jp/samuraiblue/kirincupsoccer_2026/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20261114-80eaa38bfe8bf76a@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20261114T191500
-DTEND;TZID=Asia/Tokyo:20261114T211500
-SUMMARY:代表[A]ブラジル【MIZUHO BLUE CHALLENGE THE KALLANG FOOTBALL 
- SERIES SINGAPORE】
-DESCRIPTION:大会名: MIZUHO BLUE CHALLENGE THE KALLANG FOOTBALL SERIES SI
- NGAPORE\n対戦カード: 日本代表 vs ブラジル\nキックオフ: 1
- 9:15 (JST)\n会場: カラン(シンガポール)／シンガポールナ
- ショナルスタジアム\n試合結果: 〇3-2\n詳細ページ: https:
- //www.jfa.jp/samuraiblue/20261117/\n\n※JFA公式サイトより自動取
- 得した日程情報です。
-LOCATION:カラン(シンガポール)／シンガポールナショナル
- スタジアム
-URL:https://www.jfa.jp/samuraiblue/20261117/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:jfa-match-20261117-31dcd8b4f75c241e@jfa.jp
-DTSTAMP:20261231T001535Z
-DTSTART;TZID=Asia/Tokyo:20261117T221000
-DTEND;TZID=Asia/Tokyo:20261118T001000
-SUMMARY:代表[A]パラグアイ【MIZUHO BLUE CHALLENGE THE KALLANG FOOTBA
- LL SERIES SINGAPORE】
-DESCRIPTION:大会名: MIZUHO BLUE CHALLENGE THE KALLANG FOOTBALL SERIES SI
- NGAPORE\n対戦カード: 日本代表 vs パラグアイ\nキックオフ
- : 22:10 (JST)\n会場: カラン(シンガポール)／シンガポール
- ナショナルスタジアム\n試合結果: ●1-2\n詳細ページ: htt
- ps://www.jfa.jp/samuraiblue/20261117/\n\n※JFA公式サイトより自動
- 取得した日程情報です。
-LOCATION:カラン(シンガポール)／シンガポールナショナル
- スタジアム
-URL:https://www.jfa.jp/samuraiblue/20261117/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:jfa-match-20270325-1efcce9fef47d3b0@jfa.jp
-DTSTAMP:20261231T001535Z
+DTSTAMP:20261231T235742Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:代表[H]未定【キリンチャレンジカップ2027】
@@ -256,7 +37,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:jfa-match-20270330-9b526eb56a84ae20@jfa.jp
-DTSTAMP:20261231T001535Z
+DTSTAMP:20261231T235742Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:代表[H]未定【キリンチャレンジカップ2027】
@@ -272,7 +53,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:jfa-match-20270611-5c3acb4d9dfdc940@jfa.jp
-DTSTAMP:20261231T001535Z
+DTSTAMP:20261231T235742Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:代表[H]未定【キリンチャレンジカップ2027】
@@ -288,7 +69,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:jfa-match-20270615-e7d88c3e9de0d19a@jfa.jp
-DTSTAMP:20261231T001535Z
+DTSTAMP:20261231T235742Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:代表[H]未定【キリンチャレンジカップ2027】
@@ -304,7 +85,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:jfa-match-20270923-b0d237d4c94f14fa@jfa.jp
-DTSTAMP:20261231T001535Z
+DTSTAMP:20261231T235742Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:代表[A]未定【キリンチャレンジカップ2027】
@@ -320,7 +101,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:jfa-match-20270926-9da04c1d81e01ceb@jfa.jp
-DTSTAMP:20261231T001535Z
+DTSTAMP:20261231T235742Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:代表[A]未定【キリンチャレンジカップ2027】
